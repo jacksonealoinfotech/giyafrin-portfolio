@@ -1,0 +1,5 @@
+/*
+ * Fonts are self-hosted through @fontsource packages (imported in src/main.tsx):
+ *   Syne (display), Instrument Serif (editorial accents), Manrope (body).
+ * Font family tokens live in src/features/portfolio/styles/portfolio.css (@theme).
+ */
